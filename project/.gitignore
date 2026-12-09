@@ -9,6 +9,7 @@ env/
 
 checkpoints/*
 !checkpoints/.gitkeep
+!checkpoints/*.pt
 logs/*
 !logs/.gitkeep
 test*_episodes.jsonl
