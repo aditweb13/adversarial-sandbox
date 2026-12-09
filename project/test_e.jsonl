@@ -1,3 +1,0 @@
-{"episode": 0, "outcome": "timeout", "total_rewards": {"hunter_1": -0.01, "hunter_2": -0.01, "malware": 0.01}, "duration_steps": 200, "epsilon_values": {"hunter_1": 0.0, "hunter_2": 0.0, "malware": 0.0}}
-{"episode": 1, "outcome": "neutralized", "total_rewards": {"hunter_1": -0.01, "hunter_2": -0.01, "malware": 0.01}, "duration_steps": 29, "epsilon_values": {"hunter_1": 1.0, "hunter_2": 1.0, "malware": 1.0}}
-{"episode": 2, "outcome": "neutralized", "total_rewards": {"hunter_1": -0.01, "hunter_2": -1.01, "malware": 0.01}, "duration_steps": 39, "epsilon_values": {"hunter_1": 0.9995250000000001, "hunter_2": 0.9995250000000001, "malware": 0.9995250000000001}}

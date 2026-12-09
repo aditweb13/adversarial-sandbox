@@ -11,3 +11,6 @@ checkpoints/*
 !checkpoints/.gitkeep
 logs/*
 !logs/.gitkeep
+test*_episodes.jsonl
+test*_steps.jsonl
+tmp_*.jsonl
