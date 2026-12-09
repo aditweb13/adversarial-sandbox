@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.appmod/
+.github/
+.impeccable/
+*.py[cod]
+*$py.class
