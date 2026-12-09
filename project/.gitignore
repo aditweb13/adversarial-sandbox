@@ -13,4 +13,6 @@ logs/*
 !logs/.gitkeep
 test*_episodes.jsonl
 test*_steps.jsonl
+test_e.jsonl
+test_s.jsonl
 tmp_*.jsonl
